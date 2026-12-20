@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lakshmi Charan — portfolio</title>
+  <meta name="description" content="Lakshmi Charan — first-year B.Tech CS student at Newton School of Technology (S-VYASA), Bengaluru. Python, the web, and how AI actually works." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#top"><span class="dot"></span> cherryx18 @mission-control</a>
+    <nav>
+      <a href="#missions">missions</a>
+      <a href="#about">about</a>
+      <a href="#log">log</a>
+      <a href="#contact">contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-left">
+        <p class="eyebrow">// PORTFOLIO · V1.0</p>
+        <h1>Lakshmi<br /><span class="accent">Charan</span></h1>
+        <p class="tagline">I learn by building: Python, the web, and how AI actually works.</p>
+        <p class="meta">First-year B.Tech CS · Newton School of Technology (S-VYASA) · Bengaluru</p>
+        <div class="actions">
+          <a class="btn primary" href="#missions">See my missions ↓</a>
+          <a class="btn ghost" href="mailto:dlcharan08@gmail.com">Email me</a>
+        </div>
+      </div>
+
+      <div class="terminal hero-terminal" aria-label="terminal">
+        <div class="term-head">
+          <span class="t-dots"><i class="r"></i><i class="y"></i><i class="g"></i></span>
+          <span class="term-title">cherryx18@bengaluru: ~</span>
+        </div>
+        <div class="term-body" id="heroTerm">
+          <div class="line"><span class="prompt">$</span> <span class="cmd">whoami</span></div>
+          <div class="out">lakshmi charan</div>
+          <div class="line"><span class="prompt">$</span> <span class="cmd">cat focus.txt</span></div>
+          <div class="out">python · web · open source · how AI actually works</div>
+          <div class="line"><span class="prompt">$</span> <span class="cmd">status</span></div>
+          <div class="out green">open to internships</div>
+          <div class="line"><span class="prompt">$</span> <span class="cursor">█</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MISSIONS -->
+    <section id="missions" class="section">
+      <p class="eyebrow">01 / missions log</p>
+      <h2>Three missions, each with a live demo to poke at.</h2>
+
+      <div class="mission-grid">
+        <article class="mission card">
+          <div class="mission-top">
+            <span class="tag">Exp. 01 · Teaching tool</span>
+            <h3>LLM Playground</h3>
+            <p>A Groq playground with real streaming LLM calls: live thinking, web-search sources, speed and token stats, and curl/Python export.</p>
+          </div>
+          <div class="chips"><span>JavaScript</span><span>HTML/CSS</span></div>
+          <div class="demo">
+            <div class="demo-head">mini demo · token stream</div>
+            <div class="demo-out" id="llmOut">press ▶ generate to stream a reply</div>
+            <div class="demo-row">
+              <button id="llmRun" class="mini-btn" type="button">▶ Generate</button>
+              <span class="demo-stat"><b id="llmTok">0</b> tokens · <b id="llmTps">0</b> tok/s</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="mission card">
+          <div class="mission-top">
+            <span class="tag">Exp. 02 · Learning missions</span>
+            <h3>Digital Detective</h3>
+            <p>CS fundamentals as missions: the terminal, operating systems, number systems, Git and networking.</p>
+          </div>
+          <div class="chips"><span>Python</span></div>
+          <div class="demo">
+            <div class="demo-head">mini demo · terminal</div>
+            <div class="demo-out" id="detOut">detective@lab:~$ try: whoami, ls missions, help</div>
+            <form class="demo-row" id="detForm">
+              <span class="demo-prompt">$</span>
+              <input id="detIn" type="text" autocomplete="off" placeholder="type a command" aria-label="terminal command" />
+            </form>
+          </div>
+        </article>
+
+        <article class="mission card">
+          <div class="mission-top">
+            <span class="tag">Exp. 03 · Teaching tool</span>
+            <h3>LLM Pipeline Explorer</h3>
+            <p>An interactive lab that shows how text becomes tokens and embeddings: train a tokenizer, plot sentences in 3D, compare cosine similarity.</p>
+          </div>
+          <div class="chips"><span>JavaScript</span><span>HTML/CSS</span></div>
+          <div class="demo">
+            <div class="demo-head">mini demo · tokenizer</div>
+            <div class="demo-out" id="tokOut">un#10464believ#29768able#2001</div>
+            <form class="demo-row" id="tokForm">
+              <span class="demo-prompt">›</span>
+              <input id="tokIn" type="text" autocomplete="off" placeholder="type a word to split" aria-label="word to tokenize" value="unbelievable" />
+            </form>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <p class="eyebrow">02 / about me</p>
+      <h2>Hi, I'm Lakshmi Charan.</h2>
+
+      <div class="about-grid">
+        <div class="card about-card">
+          <p>I'm a first-year <b>B.Tech Computer Science</b> student at <b>Newton School of Technology (S-VYASA)</b> in Bengaluru.</p>
+          <p>I build interactive things that explain how AI and LLMs work under the hood. If I can draw it on paper, I can build it.</p>
+          <div class="about-box">
+            <span class="mini-label">DESTINATION</span>
+            <div>SDE / AI internship</div>
+            <div class="muted">Bengaluru · or remote</div>
+            <div class="status-pill">open to offers</div>
+          </div>
+        </div>
+
+        <div class="card about-card">
+          <div>
+            <span class="mini-label">learning now</span>
+            <ul class="list">
+              <li>DSA, on a 12-week plan</li>
+              <li>How LLMs work, end to end</li>
+            </ul>
+          </div>
+          <div>
+            <span class="mini-label">toolbox</span>
+            <div class="chips wrap">
+              <span>Python</span><span>C++</span><span>C</span><span>JavaScript</span><span>HTML</span><span>CSS</span><span>Node.js</span><span>Git</span><span>GitHub</span><span>VS Code</span><span>Vercel</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LOG -->
+    <section id="log" class="section">
+      <p class="eyebrow">03 / lab log</p>
+      <h2>Dated entries, in ink.</h2>
+
+      <ol class="log-list">
+        <li class="log-entry card">
+          <span class="log-date">2026</span>
+          <div>
+            <h3>Started B.Tech at Newton School of Technology</h3>
+            <p>Computer Science, with S-VYASA, in Bengaluru.</p>
+          </div>
+        </li>
+        <li class="log-entry card">
+          <span class="log-date">2026</span>
+          <div>
+            <h3>Started building AI teaching tools</h3>
+            <p>LLM Pipeline Explorer and LLM Playground: how language models work, one step at a time.</p>
+          </div>
+        </li>
+        <li class="log-entry card">
+          <span class="log-date">now</span>
+          <div>
+            <h3>Looking for an SDE / AI internship</h3>
+            <p>Bengaluru or remote. Meanwhile: DSA and more LLM internals.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <p class="eyebrow">04 / contact</p>
+      <h2>Leave a note.</h2>
+      <p class="meta">Internships, hackathon teams, or just to talk LLMs.</p>
+
+      <div class="contact-grid">
+        <div class="card">
+          <span class="mini-label">reach me directly</span>
+          <p><a class="link" href="mailto:dlcharan08@gmail.com">dlcharan08@gmail.com</a></p>
+          <p><a class="link" href="https://github.com/cherryx18">GitHub ↗</a></p>
+        </div>
+
+        <form class="card contact-form" id="noteForm">
+          <label>Your name<input id="noteName" type="text" placeholder="your name" /></label>
+          <label>Your note<textarea id="noteBody" rows="4" placeholder="say hi or drop a mission idea"></textarea></label>
+          <button class="btn primary" type="submit">Stamp &amp; send ✉</button>
+          <p class="muted small">Opens your mail app with this note inside.</p>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      <span>cherryx18 @mission-control</span>
+      <span>still learning, always shipping</span>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

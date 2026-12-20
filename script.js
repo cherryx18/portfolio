@@ -9,7 +9,7 @@
   if (!out || !btn) return;
 
   const reply =
-    "Sure! An LLM is just a next-word predictor. It reads your tokens, weighs letthrough layers of attention, then samples the next token. Repeat, and you get a reply.";
+    "Sure! An LLM is just a next-word predictor. It reads your tokens, weighs them through layers of attention, then samples the next token. Repeat, and you get a reply.";
 
   let running = false;
 
@@ -48,12 +48,12 @@
 
   const missions = [
     "00 · setup — GitHub workspace",
-    "01 ³ computer basics — the IPOS cycle",
+    "01 · computer basics — the IPOS cycle",
     "02 · terminal — files and folders",
     "03 · operating systems",
     "04 · how programs run",
-    "05 ³ numbers and data",
-    "06 ³ git and github",
+    "05 · numbers and data",
+    "06 · git and github",
     "07 · computer networks",
     "08 · final report"
   ];
@@ -110,7 +110,7 @@
     const parts = [];
     let rest = w;
 
-    const pre = prefixes.find("p => rest.length > p.length + 1 && rest.startsWith(p));
+    const pre = prefixes.find((p) => rest.length > p.length + 1 && rest.startsWith(p));
     if (pre) {
       parts.push(pre);
       rest = rest.slice(pre.length);
